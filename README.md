@@ -48,4 +48,4 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ---
 
-Built for the [best gardening game bounty](https://make.fun/c/best-gardening-game-20261201-2200) on make.fun. Referral code: `amzcd6wq`.
+Built for the [best gardening game bounty](https://make.fun/c/best-gardening-game-20261201-2200) on make.fun — [bounty page](https://make.fun/bounty/best-gardening-game-20261201-2200). Referral code: `amzcd6wq`.
